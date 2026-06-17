@@ -1,0 +1,35 @@
+/* ==========================
+   COULEURS PAR FILIÈRE
+========================== */
+
+.filiere-GI {
+   background-color: #e3f2fd;
+   /* bleu clair */
+}
+
+.filiere-ID {
+   background-color: #fff3e0;
+   /* orange clair */
+}
+
+.filiere-TDIA {
+   background-color: #e8f5e9;
+   /* vert clair */
+}
+
+.filiere-GE {
+   background-color: #fce4ec;
+   /* rose clair */
+}
+
+.filiere-GC {
+   background-color: #f3e5f5;
+   /* violet clair */
+}
+
+.filiere-INFO {
+   background-color: #e0f7fa;
+   /* cyan clair */
+}
+
+/* Ajoutez d'autres filières selon vos besoins */
